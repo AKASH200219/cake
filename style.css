@@ -1,0 +1,444 @@
+.nav1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.nav{
+   color: white;
+   position: relative;
+}
+.nav1 h1{
+   font-size: 60px;
+   color: rgb(224, 149, 10);
+}
+/* .na1 a{ 
+   color:black !important;
+}
+.na1 a:hover{
+   color: gold !important;
+}
+.na1{
+   background-color: white;
+   a{
+      color: black !important;
+   }
+} */
+
+.nav1 button{
+   height: 28px;
+   display: flex;
+   padding: 5px;
+   border-color: rgb(235, 213, 15);
+   background-color: transparent;
+   color: rgb(224, 149, 10);
+}
+.nav1 button:hover{
+   background-color: rgb(226, 160, 17);
+   color: black;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.bitcount-prop-single-hed {
+   font-family: "Dancing Script", cursive;
+   font-optical-sizing: auto;
+   font-weight: 600;
+   font-style: normal;
+   font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+.nav2{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    border: 1px solid rgb(196, 190, 190);  
+    height: 50px;
+    align-items: center;
+    border: hidden;  
+}
+.navv2{
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background-color: black;
+}
+.nav2 button{
+    background: none;
+  
+    border: none;          
+    outline: none;        
+    box-shadow: none;            
+    outline: none;
+    font-size: 16px;
+    border-bottom: 1px solid transparent;
+    color: white;
+}
+.nav2 button:hover{
+   border-bottom: 1px solid rgb(226, 160, 17);
+   color: gold;
+}
+.na{
+    display: block;
+    position: relative;
+     
+}
+
+.na1{
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 20px;
+    left: 0;
+    background-color: white;
+    padding: 10px;
+    width: 120px;
+    color: black ;
+}
+
+.na button{  
+    width: 80px;
+    
+}
+.na:hover .na1{
+    display: flex;  
+}
+.na1 a{
+   color: black !important;
+   text-decoration: none;
+}
+.na1 a:hover{
+   color: gold !important;
+}
+.nav2 a{
+   color: rgb(22, 21, 21) !important;
+   text-decoration: none;
+}
+.body1{
+    background-image: url('https://preview.colorlib.com/theme/cakeshop/assets/img/hero/h1_hero1.jpg');
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    font-size: 30px;
+    padding: 100px;
+}
+.body1 button{
+   padding:15px;
+   width: 150px;
+   background-color:rgb(196, 167, 7); 
+}
+.body1 button:hover{
+   border-color:rgb(196, 167, 7);
+   background-color: transparent;
+   color: rgb(196, 167, 7);
+}
+.bitcount-prop-single-bh{
+  font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.7,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+.body2{
+    border: 1px solid transparent;
+    height: 100%;
+    margin-bottom: 10px;
+    color: white;
+}
+.body2 h1{
+    display: flex;
+    justify-content: center; 
+}
+.body3{
+    border: 1px solid black;
+    height: 100%;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.body3 h3{
+   color: rgb(224, 175, 13);
+   padding-left: 50px;
+   font-size: 30px; 
+}
+.body3 h4{
+      border: 1px solid black;
+      width: 500px;
+      display: flex;
+      color: white;
+}
+.body3 .bd1{
+   display: flex;
+   justify-content: space-around;
+}
+.body3 img{
+   width: 400px;
+   height: 280px;
+}
+.bd11 h4{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+.body4{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    border: 1px solid rgb(22, 21, 21);
+    margin-top: 20px;
+    color: white;
+}
+.imgg1{
+    position: relative;
+    overflow: hidden;
+}
+.imgg1 img{
+    width: 300px;
+    display: flex;
+}
+.imgg1 a{
+    position: absolute;
+    bottom: -39px;
+    text-align: center;
+    background-color: gold;
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+    transition: 0.4s ease;
+    width: 100%;  
+}
+.imgg1:hover a{
+    bottom: 1px;
+    width: 100%;
+}
+.img1,.img2,.img3{
+    border: 1px solid black;
+    padding-bottom: 30px;
+}
+.body5{
+   display: flex;
+   justify-content: center;
+   margin-top: 10px;
+}
+.body6{
+   margin-left: 150px;
+    margin-top: 30px;
+}
+.body6 h1{
+   text-align: center;
+   align-items: center;
+   color: white;
+}
+.body6 h3,.body6 span{
+   color: white;
+}
+.body6 i{
+   color: gold; 
+}
+
+.bodyy6{
+   border: 1px solid black;
+   display: flex;
+   justify-content: space-between;
+   border-left: hidden;
+   border-right: hidden;
+   width: 900px;
+   height: 60vh;
+   align-items: center;
+   padding-left: 30px;
+}
+.body62,.body63{
+   border-left: 1px solid black;
+   height: 60vh;
+}
+.body621,.body622{
+   margin-top: 90px;
+   padding-left: 30px;
+}
+.body7{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   border: 1px solid black;
+   margin-top: 70px;
+   margin-bottom: 70px;
+}
+.body7 h1{
+   color: white;
+}
+.body7 button{
+    height: 50px;
+    width: 150px;
+    background-color:rgb(196, 167, 7);
+}
+.body7 button:hover{
+   background-color: transparent;
+   border-color: gold;
+   color: gold;
+}
+.body8{
+   border: 1px solid black;
+   display: flex;
+   flex-direction: row;
+   gap: 10px;
+}
+.body8 img{
+   width: 300px;
+}
+.body81,.body82{
+   border: 1px solid black;
+   width: 600px;
+   display: flex;
+   flex-direction: row;
+}
+.body811,.body821{
+   border: 1px solid black;
+   width: 600px;
+   display: flex;
+   flex-direction: row; 
+}
+.body812,.body822{
+   padding: 10px;
+}
+.body8 h2{
+   color: gold;
+}
+.body8 h4{
+   color: white;
+}
+.body812 button,.body822 button{
+    background: none;
+    border: none;         
+    outline: none;
+    font-size: 16px;
+    border-bottom: 1px solid gold;
+    color: gold;
+}
+.body812 button:hover,.body822 button:hover{
+   width:150px;
+}
+.body91{
+   margin-top: 50px;
+   margin-bottom: 10px;
+   border: 1px solid black;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   height: 30vh;
+   color: white;
+}
+.body9 button{
+   width: 150px;
+   height: 40px;
+   border-color: gold;
+   color: gold;
+   background-color: transparent;  
+}
+.body10{
+   display: flex;
+   gap: 30px;
+   justify-content: center;
+   margin-bottom: 80px;
+}
+.body10 img{
+   width: 240px;
+}
+.body11{
+   display: flex;
+   gap: 10px;
+   border: 1px solid transparent;
+   justify-content: space-around;
+}
+.body112{
+   display: flex;
+   align-items: center;
+   gap: 20px; 
+}
+.body112 a{
+   text-decoration: none;
+   color: white;
+}
+.body112 button{
+    background: none;
+    border: none;         
+    outline: none;
+    font-size: 16px;
+    border-bottom: 1px solid transparent;
+    color: white;   
+}
+.body112 button:hover{
+   border-color:rgb(196, 167, 7);
+   background-color: transparent;
+   color: rgb(196, 167, 7);
+}
+.body12{
+   border-top: 1px solid rgb(44, 42, 42);
+   border-bottom:1px solid rgb(46, 45, 45);
+   height: 60vh;
+}
+.bd12,.body121,.body122{
+   border: 1px solid black;
+   display: flex;
+   justify-content: center;
+   gap: 50px;
+   margin-bottom: 30px;
+   margin-top: 30px;
+}
+.body121,.body122{
+   color: white;
+}
+.body122 h3{
+   color: gold;
+}
+.body121{
+   flex-direction: column;
+   width: 500px;
+}
+.bd1221,.bd1222{
+   display: flex;
+   flex-direction: column;
+   border: 1px solid black;
+   width: 180px;
+}
+.bd1212 button{
+   width: 150px;
+   height: 30px; 
+    border:1px solid rgb(136, 130, 130) ;          
+    outline: none;        
+    box-shadow: none;        
+   background-color: transparent;
+   font-size: 16px;
+   /* border-color: rgb(80, 80, 77); */
+   color: white;
+   margin-bottom: 20px;
+}
+.bd1212 button:hover{
+   border-color:rgb(196, 167, 7);
+   background-color: transparent;
+   color: rgb(196, 167, 7);
+}
+.ft{
+   display: flex;
+   justify-content: center;
+   color: white; 
+}
+.ft span,.ft i{
+   color: gold;
+}
+.body{
+   background-color: black;
+}
+.jost-d{
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
